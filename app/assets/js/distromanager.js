@@ -5,14 +5,10 @@ const { DistributionAPI, HeliosDistribution } = require('helios-core/common')
 const ConfigManager = require('./configmanager')
 
 const DISTRO_SERVERS = {
-    overnode: {
-        name: 'Serveur américain',
-        url: 'http://us-chi-1.overnode.fr:25565/distribution.json'
-    },
-    direct: {
-        name: 'Serveur européen',
-        url: 'http://151.240.30.11:10034/distribution.json'
-    }
+    craftserv: {
+        name: 'Serveur Européen',
+        url: 'http://151.240.30.17:10062/distribution.json'
+    }//n'oublie pas de mettre la virgule la },<---- si tu en ajoute un sinon ca explose (ce message est ecrit par dj pour dj)
 }
 
 exports.DISTRO_SERVERS = DISTRO_SERVERS
